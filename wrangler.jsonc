@@ -1,15 +1,13 @@
 {
-	"$schema": "./node_modules/wrangler/config-schema.json",
-	"compatibility_date": "2026-06-30",
-	"compatibility_flags": [
-		"nodejs_compat"
-	],
-	"name": "nielsbik-nl",
-	"main": "./src/worker.ts",
-	"triggers": {
-		"crons": ["0 3 * * *"]
-	},
-	"observability": {
-		"enabled": true
-	}
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "compatibility_date": "2026-06-30",
+  "compatibility_flags": ["nodejs_compat"],
+  "name": "nielsbik-nl",
+  "main": "./src/worker.ts",
+  "triggers": {
+    "crons": ["0 3 * * *"]
+  },
+  "observability": {
+    "enabled": true
+  }
 }
