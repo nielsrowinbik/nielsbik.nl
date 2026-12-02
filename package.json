@@ -28,6 +28,6 @@
   "devDependencies": {
     "@biomejs/biome": "^2.6.9",
     "@types/node": "^26.6.6",
-    "wrangler": "^4.164.0"
+    "wrangler": "^4.169.0"
   }
 }
